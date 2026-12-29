@@ -127,15 +127,20 @@ docker compose -p grade-management up -d --build
 
 停止并清理：`docker compose -p grade-management down`（加 `-v` 同时删除数据卷）。
 
-## 七、GitHub 上传说明
+## 七、GitHub 仓库
+
+本项目源码已推送至 GitHub 公开仓库：
+
+- 仓库地址：https://github.com/huangwenzhi1120/grade-management
+
+如需从本地重新推送，可执行：
 
 ```bash
 cd 大学成绩管理系统
-git init
 git add .
 git commit -m "feat: 大学成绩管理系统（Spring Boot 4 + Vue 3）"
 git branch -M main
-git remote add origin git@github.com:<你的用户名>/grade-management-system.git
+git remote add origin https://github.com/huangwenzhi1120/grade-management.git
 git push -u origin main
 ```
 
