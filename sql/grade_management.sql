@@ -2,6 +2,7 @@
 -- 大学成绩管理系统 完整数据库脚本（MySQL 8.x）
 -- 使用方法：mysql -uroot -p < grade_management.sql
 -- ============================================================
+SET NAMES utf8mb4;
 CREATE DATABASE IF NOT EXISTS grade_management DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
 USE grade_management;
 
